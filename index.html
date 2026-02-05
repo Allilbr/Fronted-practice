@@ -9,6 +9,10 @@
             font-family: 'myfonts';
             src: url('font/Google\ Savate.zip');
         }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
         body{
             background-color: var(--light-cream);
 
@@ -188,7 +192,26 @@
                 margin: 0 auto;
                 border-radius: 2px;
             }
+        @media (max-width: 768px) {
+            .shop-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 15px;
+            }
+            .product-card {
+                padding: 10px;
+            }
+        }
+        @media (max-width:480px) {
+            .shop-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            .title {
+                font-size: 24px;
+            }
+        }
             
+           
     </style>
 </head>
 <body>
@@ -207,7 +230,10 @@
       <div class="product-card">
         <div class="image-container">
         <img src="imj/chocalate milk tea.jpeg" alt="milk tea">
+         <a href="https://wa.me/77054085462?text=Привет!%20Я%20хочу%20купить%20куда%20скинуть%20деньгии?"
+            class="buy-link">
         <button class="buy-btn">BUY</button>
+         </a>
         </div>
         <p class="title">milk tea with tapioca</p>
         <p class="price">700T</p>
@@ -215,7 +241,10 @@
         <div class="product-card">
         <div class="image-container">
          <img src="imj/coconut milk tea.jpeg" alt="milk tea">
-         <button class="buy-btn">BUY</button>\
+          <a href="https://wa.me/77054085462?text=Привет!%20Я%20хочу%20купить%20куда%20скинуть%20деньгии?"
+            class="buy-link">
+         <button class="buy-btn">BUY</button>
+          </a>
         </div>
         <p class="title">milk tea with cocunat</p>
         <p class="price">800T</p>
@@ -223,7 +252,10 @@
         <div class="product-card">
             <div class="image-container">
          <img src="imj/Doble milk tea.jpeg" alt="milk tea">
+          <a href="https://wa.me/77054085462?text=Привет!%20Я%20хочу%20купить%20куда%20скинуть%20деньгии?"
+            class="buy-link">
          <button class="buy-btn">BUY</button>
+          </a>
             </div>>
         <p class="title">double milk tea</p>
         <p class="price">800T</p>
@@ -231,7 +263,10 @@
         <div class="product-card">
             <div class="image-container">
             <img src="imj/Bluberry tea.jpeg" alt="Bluberry tea">
+             <a href="https://wa.me/77054085462?text=Привет!%20Я%20хочу%20купить%20куда%20скинуть%20деньгии?"
+            class="buy-link">
             <button class="buy-btn">BUY</button>
+             </a>
             </div>
             <p class="title">Bluberry tea with piece berries</p>
             <p class="price">650T</p>
@@ -239,7 +274,10 @@
         <div class="product-card">
             <div class="image-container">
             <img src="imj/Grape tea.jpeg" alt="Fruit tea">
+             <a href="https://wa.me/77054085462?text=Привет!%20Я%20хочу%20купить%20куда%20скинуть%20деньгии?"
+            class="buy-link">
             <button class="buy-btn">BUY</button>
+             </a>
             </div>
             <p class="title">Grape and lemon tea</p>
             <p class="price">800T</p>
@@ -247,7 +285,10 @@
         <div class="product-card">
             <div class="image-container">
             <img src="imj/Lemon tea.jpeg" alt="Limonad">
+             <a href="https://wa.me/77054085462?text=Привет!%20Я%20хочу%20купить%20куда%20скинуть%20деньгии?"
+            class="buy-link">
             <button class="buy-btn">BUY</button>
+             </a>
             </div>
             <p class="title">Limonad</p>
             <p class="price ">400T</p>
@@ -255,7 +296,10 @@
         <div class="product-card">
             <div class="image-container">
             <img src="imj/Chocolate ice cream.jpeg" alt="chocalate ice cream">
+             <a href="https://wa.me/77054085462?text=Привет!%20Я%20хочу%20купить%20куда%20скинуть%20деньгии?"
+            class="buy-link">
             <button class="buy-btn">BUY</button>
+             </a>
             </div>
             <p class="title">chocalate ice cream</p>
             <p class="price">650T</p>
@@ -263,7 +307,10 @@
         <div class="product-card">
             <div class="image-container">
             <img src="imj/bluberry ice cream.jpeg" alt="bb ice cream">
+             <a href="https://wa.me/77054085462?text=Привет!%20Я%20хочу%20купить%20куда%20скинуть%20деньгии?"
+            class="buy-link">
             <button class="buy-btn">BUY</button>
+             </a>
             </div>
             <p class="title">bluberry ice cream</p>
             <p class="price">650T</p>
@@ -271,7 +318,10 @@
         <div class="product-card">
             <div class="image-container">
             <img src="imj/peach ice cream.jpeg" alt="peach ice cream">
+             <a href="https://wa.me/77054085462?text=Привет!%20Я%20хочу%20купить%20куда%20скинуть%20деньгии?"
+            class="buy-link">
             <button class="buy-btn">BUY</button>
+             </a>s
             </div>
             <p class="title">peach ice cream</p>
             <p class="price">650T</p>
