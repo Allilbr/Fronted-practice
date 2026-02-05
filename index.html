@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WE DRINK</title>
+    <style>
+        @font-face {
+            font-family: 'myfonts';
+            src: url('font/Google\ Savate.zip');
+        }
+        body{
+            background-color: var(--light-cream);
+
+            font-family: 'myfonts', sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .header, .nav, .content, .footer { 
+            width: 90%;
+            max-width: 900px;
+            margin: 0 auto 20px auto;
+            border-radius: 20px;
+            margin-bottom: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+        }
+
+        .header{
+            background: 
+            linear-gradient(135deg, #2d0b31, #520e3c);
+            color: var(--dark-texr);
+            text-align: center;
+            font-family: 'myfonts';
+            padding: 60px 20px;
+        }
+        .header h1 {
+            font-family: 'myfonts', sans-serif;
+            color: white;
+            font-size: 50px;
+            letter-spacing: 8px;
+            margin: 0;
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .nav{
+            background: white;
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .nav a {
+            margin: 0 15px;
+            color: #555;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.5s;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+        .nav a:hover {
+            color: #00a498;
+            text-shadow: 0 0 5px rgba(106, 17, 203, 0.2);
+        }
+        .content {
+            background: white;
+            background-color:transparent;
+            box-shadow: none;
+            text-align: center;
+            padding: 50px 20px;
+            line-height: 1.8;
+            color: #444;
+            margin: 0 ;
+        }
+        .footer {
+          background-color: #2d0b31;
+          color: #ffffff;
+          text-align: center;
+          padding: 40px 20px;
+          font-size: 14px;
+          border-radius: 20px 20px 0 0;
+          margin-top: 50px;
+        }
+        .footer-content {
+            font-size: 24px;
+            letter-spacing: 5px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .footer-line {
+            width: 30px;
+            height: 2px;
+            background: #daaccb;
+            margin: 15px auto;
+        }
+        .copyright {
+            font-size: 12px;
+            opacity: 0.6;
+        }
+        .shop-grid{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .product-card{
+            background: white;
+            padding: 15px;
+            border: 1px solid rgba(0, 164, 152, 0.1);
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+        .product-card:hover{
+            transform: translateY(-5px);
+        }
+        .product-card img{
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .image-container{
+          position: relative;  
+          overflow: hidden;
+          border-radius: 12px;
+        }
+        .buy-btn{
+            position: absolute;
+            top:50%;
+            left: 50%;
+            transform: translate(-50%,-50%) scale(0.8);
+            background-color: #d6202f;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 15px;
+            cursor: pointer;
+            font-weight: bold;
+            opacity: 0;
+            transition: 0.3s;}
+            .product-card:hover .buy-btn{
+                opacity: 1;
+                transform: translate(-50%, -50%) scale(1);
+            }
+            .product-card:hover img {
+                filter: blur(2px) brightness(0.8);
+                transform: scale(1.1);
+            }
+            .product-card img {
+                transition: 0.5s;
+                display: block;
+                width: 100%;
+                height: 360px;
+                object-fit: cover;
+                border-radius: 10px;
+                transition: 0.5s;
+            }
+            :root {
+                --primary-teal: #00a498;
+                --light-cream: #f8f7f2;
+                --dark-texr: #2d3436;
+                --accent-orange: #ff7a45;
+            }
+            .title{
+                color: var(--primary-teal);
+                font-weight: bold;
+            }
+            .menu-title{
+                font-size: 28px;
+                color: #00a498;
+                text-transform: uppercase;
+                letter-spacing: 2px;
+                margin-bottom: 15px;
+            }
+            .title-underline{
+                width: 60px;
+                height: 4px;
+                background: #443766;
+                margin: 0 auto;
+                border-radius: 2px;
+            }
+            
+    </style>
+</head>
+<body>
+    <h1>WE DRINK</h1>
+    <div class="header"><h1>WD</h1></div>
+    <div class="nav">
+        <a href="#">Главная</a>
+        <a href="https://www.instagram.com/wedrink_kazakhstan/"> O нас</a>
+        <a href="#">Контакты</a>
+    </div>
+    <div class="content">
+        <h2 class="menu-title">Меню, ожидающие вас!</h2> 
+        <div class="title-underline"></div>
+    </div>
+     <div class="shop-grid">
+      <div class="product-card">
+        <div class="image-container">
+        <img src="imj/chocalate milk tea.jpeg" alt="milk tea">
+        <button class="buy-btn">BUY</button>
+        </div>
+        <p class="title">milk tea with tapioca</p>
+        <p class="price">700T</p>
+      </div>
+        <div class="product-card">
+        <div class="image-container">
+         <img src="imj/coconut milk tea.jpeg" alt="milk tea">
+         <button class="buy-btn">BUY</button>\
+        </div>
+        <p class="title">milk tea with cocunat</p>
+        <p class="price">800T</p>
+        </div>
+        <div class="product-card">
+            <div class="image-container">
+         <img src="imj/Doble milk tea.jpeg" alt="milk tea">
+         <button class="buy-btn">BUY</button>
+            </div>>
+        <p class="title">double milk tea</p>
+        <p class="price">800T</p>
+        </div>
+        <div class="product-card">
+            <div class="image-container">
+            <img src="imj/Bluberry tea.jpeg" alt="Bluberry tea">
+            <button class="buy-btn">BUY</button>
+            </div>
+            <p class="title">Bluberry tea with piece berries</p>
+            <p class="price">650T</p>
+        </div>
+        <div class="product-card">
+            <div class="image-container">
+            <img src="imj/Grape tea.jpeg" alt="Fruit tea">
+            <button class="buy-btn">BUY</button>
+            </div>
+            <p class="title">Grape and lemon tea</p>
+            <p class="price">800T</p>
+        </div>
+        <div class="product-card">
+            <div class="image-container">
+            <img src="imj/Lemon tea.jpeg" alt="Limonad">
+            <button class="buy-btn">BUY</button>
+            </div>
+            <p class="title">Limonad</p>
+            <p class="price ">400T</p>
+        </div>
+        <div class="product-card">
+            <div class="image-container">
+            <img src="imj/Chocolate ice cream.jpeg" alt="chocalate ice cream">
+            <button class="buy-btn">BUY</button>
+            </div>
+            <p class="title">chocalate ice cream</p>
+            <p class="price">650T</p>
+        </div>
+        <div class="product-card">
+            <div class="image-container">
+            <img src="imj/bluberry ice cream.jpeg" alt="bb ice cream">
+            <button class="buy-btn">BUY</button>
+            </div>
+            <p class="title">bluberry ice cream</p>
+            <p class="price">650T</p>
+        </div>
+        <div class="product-card">
+            <div class="image-container">
+            <img src="imj/peach ice cream.jpeg" alt="peach ice cream">
+            <button class="buy-btn">BUY</button>
+            </div>
+            <p class="title">peach ice cream</p>
+            <p class="price">650T</p>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="footer-content">
+            <p> наслаждайся каждым глотком вместе с нами</p>
+            <div class="footer-line"></div>
+            <p class="copyright">ⓒ2026 Allilbr. All Right Reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
